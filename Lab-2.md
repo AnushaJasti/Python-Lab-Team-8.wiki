@@ -1,4 +1,4 @@
-# Team 8:
+## Team 8:
 
 Rahul Reddy Yerva
 
@@ -13,6 +13,6 @@ Anusha Jasti
 Class Id : 13
 
 ***
-# Question 1:
+### Question 1:
 
-# Introduction:
+### Introduction:
